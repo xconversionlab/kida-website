@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { BRAND, whatsappUrl } from "@/lib/brand";
-import { BrandMark } from "./BrandMark";
+import { BrandLockup } from "./BrandMark";
 import { LocaleBar, useLocale } from "./LocaleProvider";
 
 export function SiteFooter() {
@@ -13,9 +13,8 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 border-b border-line pb-12 lg:grid-cols-[1.3fr_repeat(4,minmax(0,1fr))]">
           <div className="space-y-4">
-            <Link href="/" className="inline-flex items-center gap-2.5">
-              <BrandMark className="size-8" />
-              <span className="font-display text-xl font-semibold tracking-tight">{BRAND.name}</span>
+            <Link href="/" aria-label="KIDA CABS Home" className="inline-block">
+              <BrandLockup variant="footer" />
             </Link>
             <p className="max-w-xs text-sm leading-relaxed text-muted">
               {copy.footer.tagline}

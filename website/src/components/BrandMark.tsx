@@ -1,15 +1,92 @@
+import { BRAND } from "@/lib/brand";
 import type { VehicleCategoryId } from "@/lib/vehicles";
 
-export function BrandMark({ className = "size-8" }: { className?: string }) {
+/**
+ * Official Kida slanted K-with-curved-highway-road emblem.
+ * Uses transparent negative-space road gaps and dashed lane markings
+ * so it adapts cleanly to any light or dark surface via `currentColor`.
+ */
+export function BrandMark({ className = "h-8 w-10" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
-      <rect width="32" height="32" rx="8" fill="#0E6B5C" />
+    <svg viewBox="0 0 100 84" className={className} aria-hidden="true">
+      {/* Upper slanted K stem + upper-right arm */}
       <path
-        fill="#F3EFE7"
-        d="M8.5 7h4.6v7.7L19.4 7h5.4l-6.7 8.1L25.2 25h-5.6l-4.9-7.1-1.6 1.8V25H8.5V7z"
+        fill="currentColor"
+        d="M15 51 L26.5 21 C30 12 36 8 46 8 L59 8 L50 25 L64 8 L93 8 L58 37 C64 35 69 34 74 34 C54 34 32 40 15 51 Z"
       />
-      <circle cx="23.5" cy="9" r="2.2" fill="#C56A1A" />
+      {/* Curved highway ribbon with perspective dashed centerline cutouts */}
+      <path
+        fill="currentColor"
+        fillRule="evenodd"
+        d="M4 78 C19 54 43 38 80 35.5 C55 44 42 58 34 78 Z
+           M15.5 74 L21.5 64.5 L28 64.5 L22.5 74 Z
+           M26.5 59.5 L32.5 52 L38 52 L32.5 59.5 Z
+           M39 48 L45.5 43 L50 43 L44 48 Z"
+      />
+      {/* Lower-right K leg */}
+      <path
+        fill="currentColor"
+        d="M44.5 51 C50.5 46 57.5 42 64.5 39.5 L88 71.5 C90 74.5 88 78 84 78 L68 78 C64.5 78 62.5 76.5 60.5 73.5 Z"
+      />
     </svg>
+  );
+}
+
+export function BrandLockup({
+  variant = "header",
+}: {
+  variant?: "header" | "footer" | "showcase";
+}) {
+  if (variant === "header") {
+    return (
+      <span className="inline-flex items-center gap-2.5 whitespace-nowrap">
+        <BrandMark className="h-8 w-10 shrink-0 text-ink" />
+        <span className="inline-flex items-baseline gap-1.5 font-display text-xl font-semibold tracking-tight leading-none">
+          <span>
+            <span className="text-ink">Ki</span>
+            <span className="text-accent">da</span>
+          </span>
+          <span className="text-muted/60 font-normal" aria-hidden="true">|</span>
+          <span lang="mr" className="text-[1.06rem] font-semibold">
+            <span className="text-ink">कि</span>
+            <span className="text-accent">डा</span>
+          </span>
+        </span>
+      </span>
+    );
+  }
+
+  const isShowcase = variant === "showcase";
+
+  return (
+    <div className="inline-flex items-center gap-3.5">
+      <BrandMark className={isShowcase ? "h-14 w-16 shrink-0 text-ink" : "h-10 w-12 shrink-0 text-ink"} />
+      <div className="min-w-0">
+        <div
+          className={
+            isShowcase
+              ? "flex items-baseline gap-2 font-display text-3xl font-semibold tracking-tight leading-none"
+              : "flex items-baseline gap-1.5 font-display text-2xl font-semibold tracking-tight leading-none"
+          }
+        >
+          <span>
+            <span className="text-ink">Ki</span>
+            <span className="text-accent">da</span>
+          </span>
+          <span className="text-muted/60 font-normal" aria-hidden="true">|</span>
+          <span lang="mr">
+            <span className="text-ink">कि</span>
+            <span className="text-accent">डा</span>
+          </span>
+        </div>
+        <p className={isShowcase ? "mt-1.5 text-xs font-medium text-ink sm:text-sm" : "mt-1 text-[11px] font-medium text-ink"}>
+          {BRAND.legalName}
+        </p>
+        <p lang="mr" className={isShowcase ? "text-xs text-muted sm:text-sm" : "text-[11px] text-muted"}>
+          {BRAND.legalNameMr}
+        </p>
+      </div>
+    </div>
   );
 }
 

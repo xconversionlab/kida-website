@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BrandLockup } from "@/components/BrandMark";
 import { BRAND } from "@/lib/brand";
 import { MediaFrame } from "@/components/MediaFrame";
 
@@ -17,8 +18,11 @@ export default function AboutPage() {
           <h1 className="mt-3 font-display text-4xl text-ink sm:text-5xl">
             Connecting people, places and possibilities across Maharashtra.
           </h1>
-          <p className="mt-4 text-base leading-relaxed text-muted">
-            KIDA CABS was conceived around a practical reality: mobility across India cannot assume every commuter owns the latest smartphone, speaks only English, or lives beside a numbered street address.
+          <div className="mt-6 rounded-2xl border border-line bg-surface p-5">
+            <BrandLockup variant="showcase" />
+          </div>
+          <p className="mt-5 text-base leading-relaxed text-muted">
+            KIDA CABS ({BRAND.shortName} {BRAND.legalName}) was conceived around a practical reality: mobility across India cannot assume every commuter owns the latest smartphone, speaks only English, or lives beside a numbered street address.
           </p>
           <p className="mt-4 text-base leading-relaxed text-muted">
             Ahead of our commercial launch on {BRAND.launchDate}, we are uniting Customer Apps, Captain onboarding, WhatsApp assistance, and voice-desk dispatch into one disciplined platform tailored for Maharashtra&apos;s metros, towns, and villages.

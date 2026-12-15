@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { BRAND, whatsappUrl } from "@/lib/brand";
-import { BrandMark } from "./BrandMark";
+import { BrandLockup } from "./BrandMark";
 import { LocaleBar, useLocale } from "./LocaleProvider";
 
 export function SiteHeader() {
@@ -43,13 +43,13 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-8 px-4 py-3 sm:px-6">
-        {/* Zone 1: Single-line Brand Wordmark */}
+        {/* Zone 1: Official Kida Brand Lockup */}
         <Link
           href="/"
-          className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+          aria-label="KIDA CABS Home"
+          className="inline-flex items-center whitespace-nowrap shrink-0 text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
         >
-          <BrandMark className="size-8 shrink-0" />
-          <span className="font-display text-xl font-semibold tracking-tight">{BRAND.name}</span>
+          <BrandLockup variant="header" />
         </Link>
 
         {/* Zone 2: Concise single-line text links */}

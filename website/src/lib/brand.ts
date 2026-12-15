@@ -1,6 +1,10 @@
 export const BRAND = {
   name: "KIDA CABS",
   shortName: "Kida",
+  shortNameMr: "किडा",
+  bilingualWordmark: "Kida | किडा",
+  legalName: "Transportation Services and Roadlines Pvt. Ltd.",
+  legalNameMr: "वाहतूक सेवा आणि रोडलाईन्स प्रा. लि.",
   domain: "https://kidacabs.com",
   contactDisplay: "+91 7030700322",
   contactTel: "tel:+917030700322",
