@@ -2,7 +2,7 @@
  * INTERNAL REVIEW NOTICE:
  * All legal documents below are PRE-LAUNCH DRAFTS for KIDA CABS.
  * They MUST receive formal business and legal counsel approval prior to
- * commercial publication for the January 1, 2027 Maharashtra launch.
+ * commercial publication for the January 26, 2027 Maharashtra launch.
  */
 
 export interface LegalSection {
@@ -19,7 +19,7 @@ export interface LegalDocument {
 }
 
 export const LEGAL_DRAFT_NOTICE =
-  "INTERNAL PRE-LAUNCH DRAFT — Requires formal business and legal counsel approval before production publication for January 1, 2027.";
+  "INTERNAL PRE-LAUNCH DRAFT — Requires formal business and legal counsel approval before production publication for January 26, 2027.";
 
 export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
   "privacy-policy": {
@@ -64,8 +64,8 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
       {
         heading: "1. Platform Role & Pre-Launch Status",
         paragraphs: [
-          "KIDA CABS is preparing a multi-modal mobility marketplace connecting riders with independent Captains operating Bike Taxis, Auto Rickshaws, Mini Cabs, Sedan Cabs, and 7-Seater Vehicles across Maharashtra, India.",
-          "Commercial ride operations are targeted for January 1, 2027. Pre-launch submissions on this portal do not create a binding transport contract or guarantee onboarding approval.",
+          "KIDA CABS is preparing a multi-modal mobility marketplace connecting riders with independent Captains operating Auto Rickshaws, Mini Cabs, Sedan Cabs, and 7-Seater Vehicles across Maharashtra, India.",
+          "Commercial ride operations are targeted for January 26, 2027. Pre-launch submissions on this portal do not create a binding transport contract or guarantee onboarding approval.",
         ],
       },
       {
@@ -98,7 +98,7 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
       {
         heading: "2. Post-Arrival & No-Show Guidelines",
         paragraphs: [
-          "Exact grace windows and nominal waiting or post-arrival cancellation schedules will be published clearly in the app and fare summary before commercial launch on January 1, 2027.",
+          "Exact grace windows and nominal waiting or post-arrival cancellation schedules will be published clearly in the app and fare summary before commercial launch on January 26, 2027.",
         ],
       },
       {
@@ -124,7 +124,7 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
       {
         heading: "2. Production Account & Data Erasure",
         paragraphs: [
-          "Prior to January 1, 2027 commercial launch, customers and Captains will be able to export or permanently delete their account profile, saved landmarks, and non-statutory trip records directly inside app settings or by submitting a verified request to grievance@kidacabs.com or +91 7030700322.",
+          "Prior to January 26, 2027 commercial launch, customers and Captains will be able to export or permanently delete their account profile, saved landmarks, and non-statutory trip records directly inside app settings or by submitting a verified request to grievance@kidacabs.com or +91 7030700322.",
         ],
       },
       {

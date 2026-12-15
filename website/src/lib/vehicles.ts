@@ -1,4 +1,4 @@
-export type VehicleCategoryId = "bike" | "auto" | "mini" | "sedan" | "xl";
+export type VehicleCategoryId = "auto" | "mini" | "sedan" | "xl";
 
 export interface VehicleCategory {
   id: VehicleCategoryId;
@@ -16,68 +16,6 @@ export interface VehicleCategory {
 }
 
 export const VEHICLE_CATEGORIES: VehicleCategory[] = [
-  {
-    id: "bike",
-    slug: "bike-taxi",
-    href: "/vehicles/bike-taxi",
-    seats: 1,
-    image: "/images/bike-taxi.jpg",
-    imageAlt: "Commuter motorcycle rider wearing a helmet on a Maharashtra avenue",
-    name: {
-      en: "Bike Taxi",
-      mr: "बाइक टॅक्सी",
-      hi: "बाइक टैक्सी",
-    },
-    kicker: {
-      en: "Single rider · Agile urban & last-mile commute",
-      mr: "१ प्रवासी · शहर आणि शेवटच्या टप्प्याचा प्रवास",
-      hi: "1 यात्री · तेज़ शहरी और लास्ट-माइल सफर",
-    },
-    summary: {
-      en: "Built for solo daily commutes, narrow market lanes, and quick station-to-home connections across Maharashtra cities and towns.",
-      mr: "महाराष्ट्रातील शहरे व गावांमध्ये एकट्या प्रवासासाठी, बाजारपेठेतील अरुंद रस्त्यांसाठी आणि स्टेशन कनेक्टिव्हिटीसाठी उपयुक्त.",
-      hi: "महाराष्ट्र के शहरों और कस्बों में अकेले दैनिक सफर, बाजार की संकरी गलियों और स्टेशन कनेक्टिविटी के लिए उपयुक्त।",
-    },
-    idealFor: {
-      en: [
-        "Solo office and college commutes during peak traffic hours",
-        "Last-mile hops between railway stations, metro stops, and residential lanes",
-        "Short intra-town errands where four-wheelers take longer to navigate",
-      ],
-      mr: [
-        "गर्दीच्या वेळेत ऑफिस आणि कॉलेजचा एकटा प्रवास",
-        "रेल्वे स्टेशन, मेट्रो आणि घरादरम्यानचा शेवटचा टप्पा",
-        "शहरांतर्गत जलद कामांसाठी सोयीस्कर पर्याय",
-      ],
-      hi: [
-        "व्यस्त समय में ऑफिस और कॉलेज का अकेला सफर",
-        "रेलवे स्टेशन, मेट्रो और घर के बीच लास्ट-माइल यात्रा",
-        "कस्बों के भीतर छोटे और तेज़ कामकाजी सफर",
-      ],
-    },
-    safetyHighlights: {
-      en: [
-        "Rider and pillion helmet requirement in Captain guidelines",
-        "Verified driver identity and vehicle registration number shown before boarding",
-        "In-app trip sharing and SOS workflow designed into the ride experience",
-      ],
-      mr: [
-        "चालक आणि प्रवाशासाठी हेल्मेट नियमांचे पालन",
-        "प्रवासापूर्वी सत्यापित वाहन क्रमांक आणि चालकाची ओळख",
-        "ट्रिप शेअरिंग आणि आपत्कालीन मदतीची सुविधा",
-      ],
-      hi: [
-        "राइडर और सह-यात्री के लिए हेलमेट दिशानिर्देश",
-        "बोर्डिंग से पहले सत्यापित चालक पहचान और वाहन नंबर",
-        "राइड में ट्रिप शेयरिंग और आपातकालीन सहायता का प्रवाह",
-      ],
-    },
-    coverageNote: {
-      en: "Designed for short-to-medium city, town, and village trips where local road access permits.",
-      mr: "शहर, तालुका आणि गावातील लहान ते मध्यम अंतराच्या प्रवासासाठी नियोजित.",
-      hi: "शहर, कस्बों और गांवों में छोटी से मध्यम दूरी की यात्राओं के लिए नियोजित।",
-    },
-  },
   {
     id: "auto",
     slug: "auto-rickshaw",

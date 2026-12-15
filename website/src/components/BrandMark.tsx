@@ -97,23 +97,6 @@ export function VehicleIllustration({
   id: VehicleCategoryId;
   className?: string;
 }) {
-  if (id === "bike") {
-    return (
-      <svg viewBox="0 0 96 48" className={className} aria-hidden="true">
-        <circle cx="22" cy="34" r="9" fill="none" stroke="currentColor" strokeWidth="2.5" />
-        <circle cx="74" cy="34" r="9" fill="none" stroke="currentColor" strokeWidth="2.5" />
-        <path
-          d="M22 34h18l10-14h16l8 14"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2.5"
-          strokeLinejoin="round"
-        />
-        <path d="M46 20h12" stroke="var(--color-accent)" strokeWidth="2.5" strokeLinecap="round" />
-        <circle cx="58" cy="18" r="3" fill="var(--color-primary)" />
-      </svg>
-    );
-  }
   if (id === "auto") {
     return (
       <svg viewBox="0 0 96 48" className={className} aria-hidden="true">

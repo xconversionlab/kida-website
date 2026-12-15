@@ -23,7 +23,6 @@ export function SiteHeader() {
     { href: "/", label: "Home" },
     { href: "/ride", label: "Ride with Kida" },
     { href: "/captain", label: "Become a Captain" },
-    { href: "/vehicles/bike-taxi", label: "Bike Taxi" },
     { href: "/vehicles/auto-rickshaw", label: "Auto Rickshaw" },
     { href: "/vehicles/mini-cabs", label: "Mini Cabs" },
     { href: "/vehicles/sedan-cabs", label: "Sedan Cabs" },

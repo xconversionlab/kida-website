@@ -5,13 +5,13 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "launch",
     question: "When does KIDA CABS launch commercial operations?",
     answer:
-      "KIDA CABS is targeting commercial launch on January 1, 2027, starting in Maharashtra, India. Pre-launch Captain registration, partner inquiries, and the connected web ride prototype are active ahead of launch.",
+      "KIDA CABS is targeting commercial launch on January 26, 2027, starting in Maharashtra, India. Pre-launch Captain registration, partner inquiries, and the connected web ride prototype are active ahead of launch.",
   },
   {
     category: "riders",
     question: "Which vehicle categories will be available on KIDA CABS?",
     answer:
-      "The Kida platform supports five vehicle categories: Bike Taxi (1 rider), Auto Rickshaw (up to 3 riders), Mini Cabs (up to 4 riders), Sedan Cabs (up to 4 riders), and 7-Seater Vehicles (up to 6 riders plus driver).",
+      "The Kida platform supports four vehicle categories: Auto Rickshaw (up to 3 riders), Mini Cabs (up to 4 riders), Sedan Cabs (up to 4 riders), and 7-Seater Vehicles (up to 6 riders plus driver).",
   },
   {
     category: "riders",

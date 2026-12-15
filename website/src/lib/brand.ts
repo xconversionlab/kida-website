@@ -9,7 +9,7 @@ export const BRAND = {
   contactDisplay: "+91 7030700322",
   contactTel: "tel:+917030700322",
   whatsappNumber: "917030700322",
-  launchDate: "January 1, 2027",
+  launchDate: "January 26, 2027",
   market: "Maharashtra, India",
   supportEmail: "support@kidacabs.com",
   partnersEmail: "partners@kidacabs.com",

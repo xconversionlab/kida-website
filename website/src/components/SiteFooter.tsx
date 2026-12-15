@@ -43,7 +43,6 @@ export function SiteFooter() {
             <h2 className="text-sm font-semibold text-ink">{copy.footer.colMobility}</h2>
             <ul className="mt-4 space-y-2.5 text-sm text-muted">
               <li><Link href="/ride" className="hover:text-ink">Ride with Kida</Link></li>
-              <li><Link href="/vehicles/bike-taxi" className="hover:text-ink">Bike Taxi</Link></li>
               <li><Link href="/vehicles/auto-rickshaw" className="hover:text-ink">Auto Rickshaw</Link></li>
               <li><Link href="/vehicles/mini-cabs" className="hover:text-ink">Mini Cabs</Link></li>
               <li><Link href="/vehicles/sedan-cabs" className="hover:text-ink">Sedan Cabs</Link></li>
@@ -104,6 +103,7 @@ export function SiteFooter() {
           <p>{copy.footer.rights}</p>
           <p className="max-w-xl">{copy.footer.legalNotice}</p>
         </div>
+        <p className="pt-8 pb-[1cm] text-center text-xs text-muted">Powered by <a href="https://xconversionlab.com" className="hover:underline">XConversionLab</a></p>
       </div>
     </footer>
   );
