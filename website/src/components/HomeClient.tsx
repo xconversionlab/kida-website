@@ -9,6 +9,7 @@ import { AppDownloadSection } from "./AppDownloadSection";
 import { FaqAccordion } from "./FaqAccordion";
 import { LocaleBar, useLocale } from "./LocaleProvider";
 import { MediaFrame } from "./MediaFrame";
+import { KidaCommitments } from "./KidaCommitments";
 import { FleetExplorer } from "./PremiumExperience";
 
 export function HomeClient() {
@@ -219,6 +220,7 @@ export function HomeClient() {
       </section>
 
       {/* 5. Customer & Captain App Download Experience */}
+      <KidaCommitments />
       <AppDownloadSection />
 
       {/* 6. Safety & Security Section */}
