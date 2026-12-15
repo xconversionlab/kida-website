@@ -1,6 +1,7 @@
 import "server-only";
 import { Pool, type PoolClient } from "pg";
 import { betterAuth } from "better-auth";
+import { sendResetEmail } from "./reset-mail.server";
 import { createHmac } from "node:crypto";
 import { NextResponse } from "next/server";
 let pool: Pool | undefined;
@@ -9,7 +10,7 @@ let auth: ReturnType<typeof createAuth>|undefined;
 export function getAuth(){return auth??=createAuth();}
 function createAuth(){const secret=process.env.BETTER_AUTH_SECRET;if(!secret)throw new Error("Authentication not configured");
 const hosts=["kidacabs.com","www.kidacabs.com","kida-website-one.vercel.app",process.env.VERCEL_URL,process.env.VERCEL_PROJECT_PRODUCTION_URL,process.env.VERCEL_BRANCH_URL].filter((x):x is string=>!!x);
-return betterAuth({database:db(),secret,baseURL:{allowedHosts:hosts,protocol:"https",fallback:"https://kidacabs.com"},trustedOrigins:hosts.map(h=>"https://"+h),emailAndPassword:{enabled:true,requireEmailVerification:false,revokeSessionsOnPasswordReset:true,resetPasswordTokenExpiresIn:1800,sendResetPassword:async({user,url})=>{const key=process.env.RESEND_API_KEY;const from=process.env.KIDA_RESET_EMAIL_FROM;if(!key||!from)throw new Error("Email delivery unavailable");const response=await fetch("https://api.resend.com/emails",{method:"POST",headers:{Authorization:"Bearer "+key,"Content-Type":"application/json"},body:JSON.stringify({from,to:[user.email],subject:"Reset your Kida password / पासवर्ड बदला",text:"Reset your Kida password using this link within 30 minutes. If you did not request this, ignore this email.\n\n"+url+"\n\nकिडा पासवर्ड बदलण्यासाठी ३० मिनिटांच्या आत ही लिंक उघडा.\nकिडा पासवर्ड बदलने के लिए 30 मिनट के अंदर लिंक खोलें."}),signal:AbortSignal.timeout(12000)});if(!response.ok)throw new Error("Email delivery unavailable");}},session:{cookieCache:{enabled:false}},advanced:{useSecureCookies:true,cookiePrefix:"kida-web"},rateLimit:{enabled:true,window:60,max:15}});}
+return betterAuth({database:db(),secret,baseURL:{allowedHosts:hosts,protocol:"https",fallback:"https://kidacabs.com"},trustedOrigins:hosts.map(h=>"https://"+h),emailAndPassword:{enabled:true,requireEmailVerification:false,revokeSessionsOnPasswordReset:true,resetPasswordTokenExpiresIn:1800,sendResetPassword:async({user,url})=>{await sendResetEmail(user.email,url);}},session:{cookieCache:{enabled:false}},advanced:{useSecureCookies:true,cookiePrefix:"kida-web"},rateLimit:{enabled:true,window:60,max:15}});}
 export class HttpError extends Error{constructor(public status:number,message:string){super(message);}}
 export function responseError(e:unknown){if(e instanceof HttpError)return NextResponse.json({ok:false,error:e.message},{status:e.status,headers:{"Cache-Control":"no-store"}});console.error("Kida website request failed");return NextResponse.json({ok:false,error:"Service temporarily unavailable. Please retry."},{status:503,headers:{"Cache-Control":"no-store"}});}
 export function sameOrigin(req:Request){const origin=req.headers.get("origin");if(origin&&origin!==new URL(req.url).origin)throw new HttpError(403,"Request origin not allowed.");const site=req.headers.get("sec-fetch-site");if(site&&site!=="same-origin"&&site!=="none")throw new HttpError(403,"Request origin not allowed.");}
