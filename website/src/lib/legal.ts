@@ -32,7 +32,7 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
         heading: "1. Scope and Purpose",
         paragraphs: [
           "This draft describes how KIDA CABS (kidacabs.com) intends to handle personal information collected through the corporate website, Customer App, Captain App, WhatsApp assistant (+91 7030700322), and phone-assisted booking desk.",
-          "Information submitted on this pre-launch website (such as Captain onboarding expressions of interest, launch-alert contacts, and support inquiries) is stored locally in your browser and validated through stateless API endpoints solely for pre-launch review.",
+          "The public website links to the authenticated Kida portals and official WhatsApp contact. Application documents and support tickets submitted through the authenticated portals are handled by the Kida backend. WhatsApp messages are subject to WhatsApp's privacy terms.",
         ],
       },
       {
@@ -112,13 +112,13 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
   "account-data-deletion": {
     slug: "account-data-deletion",
     title: "Account and Data Deletion",
-    subtitle: "Pre-launch draft explaining how riders and Captains can erase browser-stored prototype data or request account deletion.",
+    subtitle: "Pre-launch draft explaining how riders and Captains can manage browser preferences or request account deletion.",
     internalStatus: LEGAL_DRAFT_NOTICE,
     sections: [
       {
-        heading: "1. Clearing Pre-Launch Browser Submissions",
+        heading: "1. Clearing Browser Preferences",
         paragraphs: [
-          "Captain onboarding applications, inquiry tickets, and language preferences created on this website are saved in your browser's local storage. You can clear them directly at any time using your browser settings or the Delete Local Records action on our Support and Application Status views.",
+          "This public website saves language preferences in your browser. You may clear them through browser settings. For deletion of account information or submitted documents, contact the authorised Kida privacy team.",
         ],
       },
       {

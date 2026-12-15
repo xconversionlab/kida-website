@@ -50,7 +50,7 @@ export default function RidePage() {
                 href={BRAND.appPrototypeUrl}
                 className="inline-flex min-h-12 items-center gap-1.5 rounded-xl border border-line bg-paper px-5 text-sm font-semibold text-ink hover:border-ink/30"
               >
-                Open Ride Prototype
+                Open Kida customer portal
                 <ArrowUpRight className="size-4" aria-hidden="true" />
               </a>
             </div>

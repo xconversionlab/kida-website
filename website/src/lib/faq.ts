@@ -5,7 +5,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "launch",
     question: "When does KIDA CABS launch commercial operations?",
     answer:
-      "KIDA CABS is targeting commercial launch on January 26, 2027, starting in Maharashtra, India. Pre-launch Captain registration, partner inquiries, and the connected web ride prototype are active ahead of launch.",
+      "KIDA CABS is targeting commercial launch on January 26, 2027, starting in Maharashtra, India. Pre-launch onboarding assistance is available through the official Captain portal and WhatsApp.",
   },
   {
     category: "riders",
@@ -29,7 +29,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "captains",
     question: "How do drivers and vehicle owners apply to become a Kida Captain?",
     answer:
-      "Prospective Captains can submit their initial details on the Become a Captain page or contact +91 7030700322. Each submission generates a reference ID (for example, KIDA-MH-2027-0104) that can be tracked on the Application Status page.",
+      "Prospective Captains can open the secure Captain portal from the Become a Captain page, sign in and submit their application. Check progress in the same account or contact +91 7030700322.",
   },
   {
     category: "captains",

@@ -27,7 +27,7 @@ export const COPY = {
       captainCta: "Become a Captain",
       whatsappCta: "Book via WhatsApp",
       callCta: "Call +91 7030700322",
-      prototypeLink: "Open Connected Ride Prototype",
+      prototypeLink: "Open Kida customer portal",
     },
     ecosystem: {
       title: "Four connected surfaces. One trusted journey.",
@@ -46,7 +46,7 @@ export const COPY = {
         {
           index: "03",
           title: "Verified Captain Onboarding",
-          body: "Local two-wheeler riders, auto drivers, and cab owners register with transparent document verification and clear application tracking.",
+          body: "Local auto drivers and cab owners register with transparent document verification and clear application tracking.",
         },
         {
           index: "04",
@@ -64,7 +64,7 @@ export const COPY = {
       captainDesc: "Designed for Maharashtra's drivers and vehicle owners—accept rides, view landmark pickup hints, track onboarding status, and access Captain support.",
       prelaunchNote: "Pre-launch · Store links publish ahead of January 26, 2027",
       notifyAction: "Request Launch Access",
-      openPrototype: "Try Live Ride Prototype",
+      openPrototype: "Open Kida portal",
       registerCaptain: "Apply as Captain",
     },
     howItWorks: {
@@ -169,7 +169,7 @@ export const COPY = {
       captainCta: "कॅप्टन म्हणून नोंदणी करा",
       whatsappCta: "व्हॉट्सअ‍ॅपवर बुक करा",
       callCta: "कॉल करा +91 7030700322",
-      prototypeLink: "कनेक्टेड राइड प्रोटोटाइप पहा",
+      prototypeLink: "किडा ग्राहक पोर्टल पहा",
     },
     ecosystem: {
       title: "चार जोडलेल्या सेवा. एक विश्वासार्ह प्रवास.",
@@ -206,7 +206,7 @@ export const COPY = {
       captainDesc: "महाराष्ट्रातील चालक व वाहन मालकांसाठी — राइड विनंत्या, स्पष्ट लँडमार्क आणि थेट कॅप्टन मदत.",
       prelaunchNote: "प्रक्षेपणपूर्व स्थिती · २६ जानेवारी २०२७ पूर्वी अ‍ॅप स्टोअरवर उपलब्ध",
       notifyAction: "लाँच सूचना मिळवा",
-      openPrototype: "लाइव्ह प्रोटोटाइप उघडा",
+      openPrototype: "किडा पोर्टल उघडा",
       registerCaptain: "कॅप्टन अर्ज भरा",
     },
     howItWorks: {
@@ -311,7 +311,7 @@ export const COPY = {
       captainCta: "कैप्टन के रूप में जुड़ें",
       whatsappCta: "व्हाट्सएप से बुक करें",
       callCta: "कॉल करें +91 7030700322",
-      prototypeLink: "कनेक्टेड राइड प्रोटोटाइप खोलें",
+      prototypeLink: "किडा ग्राहक पोर्टल खोलें",
     },
     ecosystem: {
       title: "चार जुड़े हुए प्लेटफॉर्म। एक भरोसेमंद यात्रा।",
@@ -348,7 +348,7 @@ export const COPY = {
       captainDesc: "महाराष्ट्र के चालकों और वाहन मालिकों के लिए — राइड स्वीकार करें, लैंडमार्क संकेत देखें और कैप्टन सहायता प्राप्त करें।",
       prelaunchNote: "प्री-लॉन्च · स्टोर लिंक 26 जनवरी 2027 से पहले प्रकाशित होंगे",
       notifyAction: "लॉन्च सूचना पाएं",
-      openPrototype: "लाइव प्रोटोटाइप खोलें",
+      openPrototype: "किडा पोर्टल खोलें",
       registerCaptain: "कैप्टन आवेदन करें",
     },
     howItWorks: {

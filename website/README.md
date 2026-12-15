@@ -44,3 +44,7 @@ npm run start
 ## Legal & Pre-Launch Notice
 
 The four legal policy pages (`/legal/privacy-policy`, `/legal/terms-and-conditions`, `/legal/cancellation-refund`, `/legal/account-data-deletion`) are marked internally as pre-launch drafts requiring business and legal sign-off prior to January 26, 2027 production publication.
+
+## Connected portals
+
+Captain onboarding and status use the existing authenticated `/captain` route, with document storage and Operations review in the existing Kida database. Set `NEXT_PUBLIC_CAPTAIN_URL` and `NEXT_PUBLIC_APP_URL` to the verified official deployment. Public enquiries and launch-update requests use explicit WhatsApp handoff, not simulated tickets. Customer account support is accessed through the existing customer portal. No database credentials are needed in the corporate frontend.

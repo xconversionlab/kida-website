@@ -61,7 +61,7 @@ export function SiteFooter() {
               <li><Link href="/careers" className="hover:text-ink">Careers</Link></li>
               <li>
                 <a href={BRAND.appPrototypeUrl} className="font-medium text-primary hover:underline">
-                  Connected Ride Prototype
+                  Kida customer portal
                 </a>
               </li>
             </ul>
