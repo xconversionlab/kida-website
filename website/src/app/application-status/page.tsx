@@ -26,7 +26,7 @@ const STAGES: { key: CaptainApplicationRecord["status"]; label: string; detail: 
   {
     key: "ready_for_orientation",
     label: "03. Ready for Launch Orientation",
-    detail: "Verified for Maharashtra onboarding ahead of January 1, 2027.",
+    detail: "Verified for Maharashtra onboarding ahead of January 26, 2027.",
   },
 ];
 

@@ -94,7 +94,7 @@ export default function LocationsPage() {
         <div>
           <h2 className="font-display text-2xl text-ink">Need a corridor or district partnership?</h2>
           <p className="mt-1 text-sm text-muted">
-            Fleet operators and local town associations can register early interest ahead of January 1, 2027.
+            Fleet operators and local town associations can register early interest ahead of January 26, 2027.
           </p>
         </div>
         <div className="mt-4 flex flex-wrap gap-3 sm:mt-0">

@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, Smartphone } from "lucide-react";
 import { BRAND } from "@/lib/brand";
 import { useLocale } from "./LocaleProvider";
-import { saveInquiry } from "@/lib/storage";
 
 export function AppDownloadSection() {
   const { copy } = useLocale();
@@ -26,7 +25,7 @@ export function AppDownloadSection() {
     }
 
     try {
-      await fetch("/api/inquiries", {
+      const response = await fetch("/api/inquiries", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -37,19 +36,8 @@ export function AppDownloadSection() {
           message: `Requested launch-day notification for ${role} app ahead of January 26, 2027.`,
         }),
       });
-    } catch {
-      // local fallback handled below
-    }
-
-    saveInquiry({
-      ticketId: `KIDA-APP-${Math.random().toString(36).slice(2, 7).toUpperCase()}`,
-      channel: "launch_notify",
-      name: role === "captain" ? "Captain Launch Waitlist" : "Customer Launch Waitlist",
-      contact: clean,
-      subject: `App launch alert (${role})`,
-      message: `Requested launch-day notification for ${role} app.`,
-      submittedAt: new Date().toISOString(),
-    });
+      if (!response.ok) { setError("Online notifications are not yet available. Please contact Kida at +91 7030700322."); return; }
+    } catch { setError("Request not sent. Please try again."); return; }
     setNotified(true);
     setContact("");
   }

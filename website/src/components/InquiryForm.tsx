@@ -78,17 +78,7 @@ export function InquiryForm({
       setContact("");
       setMessage("");
     } catch {
-      const fallback: InquiryRecord = {
-        ticketId: `KIDA-REQ-${Math.random().toString(36).slice(2, 7).toUpperCase()}`,
-        channel,
-        name: cleanName,
-        contact: cleanContact,
-        subject: cleanSubject,
-        message: cleanMessage,
-        submittedAt: new Date().toISOString(),
-      };
-      saveInquiry(fallback);
-      setReceipt(fallback);
+      setError("Request not sent. Please contact Kida at +91 7030700322.");
     } finally {
       setSubmitting(false);
     }

@@ -19,7 +19,7 @@ export default function SafetyPage() {
             Safety built into every pickup, call, and ride.
           </h1>
           <p className="mt-4 text-base leading-relaxed text-muted">
-            KIDA CABS treats rider and Captain safety as operational engineering—not marketing copy. Ahead of our January 1, 2027 Maharashtra launch, every workflow enforces clear verification, explicit location consent, and transparent reporting.
+            KIDA CABS treats rider and Captain safety as operational engineering—not marketing copy. Ahead of our January 26, 2027 Maharashtra launch, every workflow enforces clear verification, explicit location consent, and transparent reporting.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
@@ -74,7 +74,7 @@ export default function SafetyPage() {
       <div className="mt-12 rounded-2xl border border-line bg-surface p-6 sm:p-8">
         <h2 className="font-display text-2xl text-ink">Transparent Pre-Launch SOS Readiness Note</h2>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">
-          The intended production SOS workflow includes emergency contact notification, live trip sharing, and escalation to a staffed safety desk. Live dispatch integration with emergency response partners will be activated only after partner agreements and operational drills are verified prior to January 1, 2027.
+          The intended production SOS workflow includes emergency contact notification, live trip sharing, and escalation to a staffed safety desk. Live dispatch integration with emergency response partners will be activated only after partner agreements and operational drills are verified prior to January 26, 2027.
         </p>
       </div>
     </div>

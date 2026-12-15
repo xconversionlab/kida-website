@@ -26,30 +26,7 @@ const CAPTAIN_STORAGE_KEY = "kida_cabs_captain_apps_v1";
 const INQUIRY_STORAGE_KEY = "kida_cabs_inquiries_v1";
 const LOCALE_STORAGE_KEY = "kida_cabs_locale_v1";
 
-export const SAMPLE_APPLICATIONS: CaptainApplicationRecord[] = [
-  {
-    referenceId: "KIDA-MH-2027-0104",
-    fullName: "Prashant Deshmukh",
-    mobile: "9822000104",
-    city: "Pune",
-    vehicleCategory: "auto",
-    licenseNumber: "MH12-SAMPLE-0104",
-    submittedAt: "2026-12-02T10:30:00.000Z",
-    status: "document_review",
-    notes: "Sample preview record: Driving licence and commercial permit under regional desk review.",
-  },
-  {
-    referenceId: "KIDA-MH-2027-0219",
-    fullName: "Snehal Kulkarni",
-    mobile: "9823000219",
-    city: "Nagpur",
-    vehicleCategory: "sedan",
-    licenseNumber: "MH31-SAMPLE-0219",
-    submittedAt: "2026-12-08T14:15:00.000Z",
-    status: "ready_for_orientation",
-    notes: "Sample preview record: Documents verified. Scheduled for Maharashtra launch orientation prior to Jan 1, 2027.",
-  },
-];
+export const SAMPLE_APPLICATIONS: CaptainApplicationRecord[] = [];
 
 export function readStoredLocale(): "en" | "mr" | "hi" | null {
   if (typeof window === "undefined") return null;
