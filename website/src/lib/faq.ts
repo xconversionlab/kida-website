@@ -29,7 +29,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "captains",
     question: "How do drivers and vehicle owners apply to become a Kida Captain?",
     answer:
-      "Prospective Captains can open the secure Captain portal from the Become a Captain page, sign in and submit their application. Check progress in the same account or contact +91 7030700322.",
+      "Prospective Captains can sign in directly on the Become a Captain page, upload documents and submit their application. Check progress on the Application Status page or contact +91 7030700322.",
   },
   {
     category: "captains",

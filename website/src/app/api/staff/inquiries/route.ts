@@ -1,0 +1,7 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { db,currentUser,limit,sameOrigin,responseError,HttpError } from "@/lib/backend.server";
+export const dynamic="force-dynamic";
+async function admin(req:Request){const user=await currentUser(req);const r=await db().query("select 1 from public.kida_user_roles r join public.kida_account_portals p on p.user_id=r.user_id and p.portal='operations' join public.\"user\" u on u.id=r.user_id and u.\"emailVerified\"=true where r.user_id=$1 and r.role='admin'",[user.id]);if(!r.rowCount)throw new HttpError(403,"Verified Kida Operations administrator access required.");return user;}
+export async function GET(req:Request){try{await admin(req);const r=await db().query("select id,channel,name,contact,subject,message,status,created_at from kida_website.inquiries order by created_at desc limit 250");return NextResponse.json({ok:true,records:r.rows},{headers:{"Cache-Control":"no-store"}});}catch(e){return responseError(e);}}
+export async function PATCH(req:Request){try{sameOrigin(req);const u=await admin(req);await limit(req,"staff-update",60,u.id);const p=z.object({id:z.string().uuid(),status:z.enum(["open","in_review","resolved","closed"])}).safeParse(await req.json());if(!p.success)throw new HttpError(400,"Invalid status.");const r=await db().query("update kida_website.inquiries set status=$2 where id=$1 returning id",[p.data.id,p.data.status]);if(!r.rowCount)throw new HttpError(404,"Request not found.");return NextResponse.json({ok:true});}catch(e){return responseError(e);}}

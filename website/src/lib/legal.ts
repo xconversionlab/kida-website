@@ -32,7 +32,7 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
         heading: "1. Scope and Purpose",
         paragraphs: [
           "This draft describes how KIDA CABS (kidacabs.com) intends to handle personal information collected through the corporate website, Customer App, Captain App, WhatsApp assistant (+91 7030700322), and phone-assisted booking desk.",
-          "The public website links to the authenticated Kida portals and official WhatsApp contact. Application documents and support tickets submitted through the authenticated portals are handled by the Kida backend. WhatsApp messages are subject to WhatsApp's privacy terms.",
+          "The website uses Kida account authentication and submits Captain applications, private documents, support tickets and other inquiries to Kida's existing backend. Access is restricted to the applicant and authorised personnel as appropriate. WhatsApp messages are subject to WhatsApp's privacy terms.",
         ],
       },
       {
