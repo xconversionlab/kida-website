@@ -325,7 +325,7 @@ export function HomeClient() {
 
             <div className="rounded-2xl border border-line bg-surface p-6 sm:p-8">
               <div className="flex items-center justify-between gap-4">
-                <p className="text-xs font-semibold text-accent">Maharashtra Rollout · Jan 1, 2027</p>
+                <p className="text-xs font-semibold text-accent">Maharashtra Rollout · Jan 26, 2027</p>
                 <Link href="/locations" className="text-xs font-semibold text-primary hover:underline">
                   All locations
                 </Link>
@@ -358,7 +358,7 @@ export function HomeClient() {
                 Frequently Asked Questions
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-muted">
-                Transparent answers on our January 1, 2027 Maharashtra launch, supported vehicles, WhatsApp &amp; phone booking, and Captain onboarding.
+                Transparent answers on our January 26, 2027 Maharashtra launch, supported vehicles, WhatsApp &amp; phone booking, and Captain onboarding.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link

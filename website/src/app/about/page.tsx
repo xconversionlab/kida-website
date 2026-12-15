@@ -45,10 +45,10 @@ export default function AboutPage() {
           </p>
         </div>
         <div className="rounded-2xl border border-line bg-surface p-6">
-          <p className="text-xs font-semibold text-primary">02. Five Verified Categories</p>
+          <p className="text-xs font-semibold text-primary">02. Four Vehicle Categories</p>
           <h2 className="mt-2 font-display text-2xl text-ink">Right-Sized Fleet</h2>
           <p className="mt-2 text-sm leading-relaxed text-muted">
-            Bike Taxis, Auto Rickshaws, Mini Cabs, Sedans, and 7-Seaters matched cleanly to local roads and family or solo journeys.
+            Auto Rickshaws, Mini Cabs, Sedans, and 7-Seaters matched cleanly to local roads and family or solo journeys.
           </p>
         </div>
         <div className="rounded-2xl border border-line bg-surface p-6">

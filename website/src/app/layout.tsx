@@ -27,14 +27,14 @@ export const metadata: Metadata = {
     template: "%s | KIDA CABS",
   },
   description:
-    "KIDA CABS is Maharashtra's connected mobility platform launching January 1, 2027 — Bike Taxi, Auto Rickshaw, Mini, Sedan, and 7-Seater rides via app, WhatsApp, and phone.",
+    "KIDA CABS is Maharashtra's connected mobility platform launching January 26, 2027 — Auto Rickshaw, Mini, Sedan, and 7-Seater rides via app, WhatsApp, and phone.",
   icons: {
     icon: "/favicon.svg",
   },
   openGraph: {
     title: "KIDA CABS — Your City. Your Journey. Your Kida.",
     description:
-      "Connecting people, places and possibilities across Maharashtra. Launching January 1, 2027.",
+      "Connecting people, places and possibilities across Maharashtra. Launching January 26, 2027.",
     url: BRAND.domain,
     siteName: BRAND.name,
     type: "website",

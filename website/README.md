@@ -6,10 +6,10 @@ Standalone Next.js App Router corporate and operational web portal for **KIDA CA
 
 - **Brand**: KIDA CABS
 - **Target Market**: Maharashtra, India
-- **Target Launch**: January 1, 2027
+- **Target Launch**: January 26, 2027
 - **Languages**: English, Marathi (`मराठी`), Hindi (`हिन्दी`)
 - **Official Helpline & WhatsApp**: `+91 7030700322`
-- **Vehicle Categories**: Bike Taxi, Auto Rickshaw, Mini Cabs, Sedan Cabs, 7-Seater Vehicles
+- **Vehicle Categories**: Auto Rickshaw, Mini Cabs, Sedan Cabs, 7-Seater Vehicles
 
 ## Local Development
 
@@ -43,4 +43,4 @@ npm run start
 
 ## Legal & Pre-Launch Notice
 
-The four legal policy pages (`/legal/privacy-policy`, `/legal/terms-and-conditions`, `/legal/cancellation-refund`, `/legal/account-data-deletion`) are marked internally as pre-launch drafts requiring business and legal sign-off prior to January 1, 2027 production publication.
+The four legal policy pages (`/legal/privacy-policy`, `/legal/terms-and-conditions`, `/legal/cancellation-refund`, `/legal/account-data-deletion`) are marked internally as pre-launch drafts requiring business and legal sign-off prior to January 26, 2027 production publication.

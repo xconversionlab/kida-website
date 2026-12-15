@@ -85,7 +85,7 @@ export default function CaptainPage() {
             Drive with KIDA CABS across Maharashtra.
           </h1>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-muted">
-            Register early as a Bike Taxi, Auto Rickshaw, Mini Cab, Sedan, or 7-Seater Captain. We verify documents transparently and keep you informed with a trackable application reference ID—never making unverified income claims.
+            Register early as a Auto Rickshaw, Mini Cab, Sedan, or 7-Seater Captain. We verify documents transparently and keep you informed with a trackable application reference ID—never making unverified income claims.
           </p>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -236,7 +236,7 @@ export default function CaptainPage() {
                   className="mt-0.5 size-4 accent-primary"
                 />
                 <span>
-                  I understand this is an early Maharashtra Captain registration ahead of the January 1, 2027 launch, and document verification is required prior to account activation.
+                  I understand this is an early Maharashtra Captain registration ahead of the January 26, 2027 launch, and document verification is required prior to account activation.
                 </span>
               </label>
 

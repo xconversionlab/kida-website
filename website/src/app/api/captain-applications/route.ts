@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import type { CaptainApplicationRecord } from "@/lib/storage";
 import type { VehicleCategoryId } from "@/lib/vehicles";
 
-const VALID_VEHICLES = new Set<VehicleCategoryId>(["bike", "auto", "mini", "sedan", "xl"]);
+const VALID_VEHICLES = new Set<VehicleCategoryId>(["auto", "mini", "sedan", "xl"]);
 
 export async function POST(request: Request) {
   try {
@@ -53,7 +53,7 @@ export async function POST(request: Request) {
       licenseNumber,
       submittedAt: new Date().toISOString(),
       status: "submitted",
-      notes: "Application queued for Maharashtra pre-launch verification ahead of January 1, 2027.",
+      notes: "Application queued for Maharashtra pre-launch verification ahead of January 26, 2027.",
     };
 
     return NextResponse.json({ ok: true, record }, { status: 201 });

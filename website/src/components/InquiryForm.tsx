@@ -108,7 +108,7 @@ export function InquiryForm({
                 Request logged · Reference <span className="tabular">{receipt.ticketId}</span>
               </p>
               <p className="text-muted">
-                Saved in this browser and validated via the website API handler. For urgent queries ahead of the January 1, 2027 rollout, call or message +91 7030700322.
+                Saved in this browser and validated via the website API handler. For urgent queries ahead of the January 26, 2027 rollout, call or message +91 7030700322.
               </p>
               <button
                 type="button"

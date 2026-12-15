@@ -34,7 +34,7 @@ export function AppDownloadSection() {
           name: role === "captain" ? "Captain Launch Waitlist" : "Customer Launch Waitlist",
           contact: clean,
           subject: `App launch alert (${role})`,
-          message: `Requested launch-day notification for ${role} app ahead of January 1, 2027.`,
+          message: `Requested launch-day notification for ${role} app ahead of January 26, 2027.`,
         }),
       });
     } catch {
@@ -131,7 +131,7 @@ export function AppDownloadSection() {
             <div className="flex items-center gap-3 text-sm">
               <CheckCircle2 className="size-5 shrink-0 text-primary" aria-hidden="true" />
               <p className="text-ink">
-                Launch notification registered for <span className="font-semibold">{role === "captain" ? "Kida Captain App" : "Kida Customer App"}</span> ahead of January 1, 2027.
+                Launch notification registered for <span className="font-semibold">{role === "captain" ? "Kida Captain App" : "Kida Customer App"}</span> ahead of January 26, 2027.
               </p>
             </div>
           ) : (
@@ -160,7 +160,7 @@ export function AppDownloadSection() {
                 type="text"
                 value={contact}
                 onChange={(e) => setContact(e.target.value)}
-                placeholder="Mobile number or email for January 1, 2027 store release link"
+                placeholder="Mobile number or email for January 26, 2027 store release link"
                 aria-label="Mobile number or email for launch notification"
                 className="h-11 flex-1 rounded-xl border border-line bg-paper px-3 text-sm text-ink outline-none focus:border-primary"
               />
