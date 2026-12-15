@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+
+  --color-paper: #f3efe7;
+  --color-paper-deep: #e6dfd2;
+  --color-surface: #fffcf8;
+  --color-ink: #1a1612;
+  --color-muted: #6f675e;
+  --color-line: #e5dcd0;
+  --color-primary: #0e6b5c;
+  --color-primary-ink: #f3fbf8;
+  --color-primary-soft: #e4f3ef;
+  --color-accent: #c56a1a;
+  --color-accent-ink: #fff8f1;
+  --color-accent-soft: #f8ead7;
+  --color-danger: #9f2d2d;
+  --color-danger-soft: #f8e6e4;
+  --color-ok: #1d7a45;
+  --color-ok-soft: #e5f4ea;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes kidaRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.kida-rise {
+  animation: kidaRise 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes kidaGlide {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+.kida-vehicle-motion {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .kida-vehicle-motion {
+  transform: translateX(5px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .kida-rise,
+  .kida-vehicle-motion {
+    animation: none;
+    transition: none;
+  }
+  .group:hover .kida-vehicle-motion {
+    transform: none;
+  }
+}

@@ -1,0 +1,21 @@
+export const BRAND = {
+  name: "KIDA CABS",
+  shortName: "Kida",
+  domain: "https://kidacabs.com",
+  contactDisplay: "+91 7030700322",
+  contactTel: "tel:+917030700322",
+  whatsappNumber: "917030700322",
+  launchDate: "January 1, 2027",
+  market: "Maharashtra, India",
+  supportEmail: "support@kidacabs.com",
+  partnersEmail: "partners@kidacabs.com",
+  careersEmail: "careers@kidacabs.com",
+  grievanceEmail: "grievance@kidacabs.com",
+  appPrototypeUrl: process.env.NEXT_PUBLIC_APP_URL || "/prototype",
+} as const;
+
+export function whatsappUrl(message?: string): string {
+  const base = `https://wa.me/${BRAND.whatsappNumber}`;
+  if (!message) return base;
+  return `${base}?text=${encodeURIComponent(message)}`;
+}
