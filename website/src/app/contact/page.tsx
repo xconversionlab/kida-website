@@ -5,7 +5,7 @@ import { InquiryForm } from "@/components/InquiryForm";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Contact KIDA CABS — +91 7030700322, WhatsApp assistant, and corporate email channels.",
+  description: "Contact KIDA CABS — customer support and operations +91 9588618904; WhatsApp chatbot +91 7030700322.",
 };
 
 export default function ContactPage() {
@@ -25,7 +25,7 @@ export default function ContactPage() {
             <div>
               <p className="flex items-center gap-2 text-xs font-semibold text-primary">
                 <Phone className="size-4" aria-hidden="true" />
-                Official Helpline
+                Customer Support &amp; Operations
               </p>
               <a href={BRAND.contactTel} className="mt-1 block font-display text-2xl text-ink tabular hover:text-primary">
                 {BRAND.contactDisplay}
@@ -35,7 +35,7 @@ export default function ContactPage() {
             <div className="border-t border-line pt-4">
               <p className="flex items-center gap-2 text-xs font-semibold text-primary">
                 <MessageCircle className="size-4" aria-hidden="true" />
-                WhatsApp Chatbot &amp; Assistance
+                WhatsApp Chatbot (WhatsApp only)
               </p>
               <a
                 href={whatsappUrl("Hello KIDA CABS")}
@@ -43,7 +43,7 @@ export default function ContactPage() {
                 rel="noopener noreferrer"
                 className="mt-1 block font-semibold text-ink tabular hover:text-primary"
               >
-                wa.me/{BRAND.whatsappNumber}
+                {BRAND.whatsappDisplay}
               </a>
             </div>
 

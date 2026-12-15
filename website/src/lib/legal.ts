@@ -31,7 +31,7 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
       {
         heading: "1. Scope and Purpose",
         paragraphs: [
-          "This draft describes how KIDA CABS (kidacabs.com) intends to handle personal information collected through the corporate website, Customer App, Captain App, WhatsApp assistant (+91 7030700322), and phone-assisted booking desk.",
+          "This draft describes how KIDA CABS (kidacabs.com) intends to handle personal information collected through the corporate website, Customer App, Captain App, WhatsApp assistant (+91 7030700322), and phone-assisted booking desk (+91 9588618904).",
           "The website uses Kida account authentication and submits Captain applications, private documents, support tickets and other inquiries to Kida's existing backend. Access is restricted to the applicant and authorised personnel as appropriate. WhatsApp messages are subject to WhatsApp's privacy terms.",
         ],
       },
@@ -50,7 +50,7 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
       {
         heading: "4. Grievance & Contact",
         paragraphs: [
-          "For privacy questions or pre-launch data inquiries, contact support@kidacabs.com, grievance@kidacabs.com, or +91 7030700322.",
+          "For privacy questions or pre-launch data inquiries, contact support@kidacabs.com, grievance@kidacabs.com, or +91 9588618904.",
         ],
       },
     ],
@@ -78,7 +78,7 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
       {
         heading: "3. Supported Booking Channels",
         paragraphs: [
-          "Bookings may be initiated through the Kida Customer App, official WhatsApp channel (+91 7030700322), or authorised phone-assisted booking desk, each governed by unified safety and trip-record standards.",
+          "Bookings may be initiated through the Kida Customer App, official WhatsApp channel (+91 7030700322), or authorised phone-assisted booking desk (+91 9588618904), each governed by unified safety and trip-record standards.",
         ],
       },
     ],
@@ -124,7 +124,7 @@ export const LEGAL_DOCS: Record<LegalDocument["slug"], LegalDocument> = {
       {
         heading: "2. Production Account & Data Erasure",
         paragraphs: [
-          "Prior to January 26, 2027 commercial launch, customers and Captains will be able to export or permanently delete their account profile, saved landmarks, and non-statutory trip records directly inside app settings or by submitting a verified request to grievance@kidacabs.com or +91 7030700322.",
+          "Prior to January 26, 2027 commercial launch, customers and Captains will be able to export or permanently delete their account profile, saved landmarks, and non-statutory trip records directly inside app settings or by submitting a verified request to grievance@kidacabs.com or +91 9588618904.",
         ],
       },
       {

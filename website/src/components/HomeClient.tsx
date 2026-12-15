@@ -174,7 +174,7 @@ export function HomeClient() {
                   rel="noopener noreferrer"
                   className="inline-flex min-h-11 items-center rounded-xl border border-line bg-surface px-5 text-sm font-semibold text-ink hover:border-ink/30"
                 >
-                  WhatsApp +91 7030700322
+                  WhatsApp {BRAND.whatsappDisplay}
                 </a>
               </div>
             </div>

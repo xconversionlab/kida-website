@@ -16,7 +16,7 @@ export default function CaptainSupportPage() {
         <p className="text-xs font-semibold text-accent">Captain Desk · {BRAND.market}</p>
         <h1 className="mt-3 font-display text-4xl text-ink sm:text-5xl">Captain Support</h1>
         <p className="mt-4 text-base leading-relaxed text-muted">
-          Guidance for Bike Taxi, Auto Rickshaw, Mini Cab, Sedan, and 7-Seater owners and drivers preparing for our {BRAND.launchDate} Maharashtra launch.
+          Guidance for Auto Rickshaw, Mini Cab, Sedan, and 7-Seater owners and drivers preparing for our {BRAND.launchDate} Maharashtra launch.
         </p>
       </div>
 
@@ -42,7 +42,7 @@ export default function CaptainSupportPage() {
                 className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-primary px-4 text-sm font-semibold text-primary-ink"
               >
                 <MessageCircle className="size-4" aria-hidden="true" />
-                WhatsApp Captain Desk
+                WhatsApp Chatbot
               </a>
             </div>
           </div>

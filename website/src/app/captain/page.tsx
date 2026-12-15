@@ -302,7 +302,7 @@ export default function CaptainPage() {
                 rel="noopener noreferrer"
                 className="inline-flex min-h-10 items-center rounded-xl bg-primary px-4 text-xs font-semibold text-primary-ink"
               >
-                WhatsApp Captain Desk
+                WhatsApp Chatbot
               </a>
               <Link
                 href="/support/captain"

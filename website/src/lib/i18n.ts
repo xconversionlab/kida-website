@@ -26,7 +26,7 @@ export const COPY = {
       rideCta: "Ride with Kida",
       captainCta: "Become a Captain",
       whatsappCta: "Book via WhatsApp",
-      callCta: "Call +91 7030700322",
+      callCta: "Call +91 9588618904",
       prototypeLink: "Open Kida customer portal",
     },
     ecosystem: {
@@ -41,7 +41,7 @@ export const COPY = {
         {
           index: "02",
           title: "WhatsApp & Call-Assisted Dispatch",
-          body: "Elders, rural commuters, and anyone without smartphone comfort can book seamlessly via +91 7030700322 on WhatsApp or voice call.",
+          body: "Elders, rural commuters, and anyone without smartphone comfort can book seamlessly via the WhatsApp chatbot at +91 7030700322 or by calling customer support at +91 9588618904.",
         },
         {
           index: "03",
@@ -74,7 +74,7 @@ export const COPY = {
         {
           num: "01",
           title: "Choose your channel",
-          body: "Open the Kida app, message +91 7030700322 on WhatsApp, or call our Maharashtra support desk directly.",
+          body: "Open the Kida app, message +91 7030700322 on WhatsApp, or call our Maharashtra support desk at +91 9588618904.",
         },
         {
           num: "02",
@@ -106,7 +106,7 @@ export const COPY = {
       captainPoints: [
         "Open to auto-rickshaw, hatchback, sedan, and 7-seater operators",
         "Transparent digital registration with real-time application status lookup",
-        "Dedicated Captain support desk reachable on +91 7030700322",
+        "Dedicated Captain support desk reachable on +91 9588618904",
         "Structured onboarding designed around local compliance and safety standards",
       ],
     },
@@ -168,7 +168,7 @@ export const COPY = {
       rideCta: "किडासोबत प्रवास करा",
       captainCta: "कॅप्टन म्हणून नोंदणी करा",
       whatsappCta: "व्हॉट्सअ‍ॅपवर बुक करा",
-      callCta: "कॉल करा +91 7030700322",
+      callCta: "कॉल करा +91 9588618904",
       prototypeLink: "किडा ग्राहक पोर्टल पहा",
     },
     ecosystem: {
@@ -183,7 +183,7 @@ export const COPY = {
         {
           index: "02",
           title: "व्हॉट्सअ‍ॅप आणि फोन कॉलद्वारे बुकिंग",
-          body: "ज्येष्ठ नागरिक आणि अ‍ॅप न वापरणाऱ्यांसाठी +91 7030700322 वर व्हॉट्सअ‍ॅप किंवा थेट कॉलद्वारे राइड बुक करण्याची सोय.",
+          body: "ज्येष्ठ नागरिक आणि अ‍ॅप न वापरणाऱ्यांसाठी +91 7030700322 वर व्हॉट्सअ‍ॅप चॅटबॉट किंवा +91 9588618904 वर थेट कॉलद्वारे राइड बुक करण्याची सोय.",
         },
         {
           index: "03",
@@ -216,7 +216,7 @@ export const COPY = {
         {
           num: "01",
           title: "सोयीचा मार्ग निवडा",
-          body: "किडा अ‍ॅप वापरा, +91 7030700322 वर व्हॉट्सअ‍ॅप संदेश पाठवा किंवा आमच्या मदत केंद्रावर कॉल करा.",
+          body: "किडा अ‍ॅप वापरा, +91 7030700322 वर व्हॉट्सअ‍ॅप संदेश पाठवा किंवा +91 9588618904 वर आमच्या मदत केंद्राला कॉल करा.",
         },
         {
           num: "02",
@@ -248,7 +248,7 @@ export const COPY = {
       captainPoints: [
         "ऑटो, मिनी, सेदान आणि ७-सीटर चालकांसाठी संधी",
         "संदर्भ क्रमांकाद्वारे अर्जाची स्थिती तपासण्याची पारदर्शक सुविधा",
-        "+91 7030700322 वर समर्पित कॅप्टन मदत डेस्क",
+        "+91 9588618904 वर समर्पित कॅप्टन मदत डेस्क",
         "स्थानिक नियम आणि सुरक्षिततेला प्राधान्य देणारी नोंदणी प्रक्रिया",
       ],
     },
@@ -310,7 +310,7 @@ export const COPY = {
       rideCta: "किडा के साथ सफर करें",
       captainCta: "कैप्टन के रूप में जुड़ें",
       whatsappCta: "व्हाट्सएप से बुक करें",
-      callCta: "कॉल करें +91 7030700322",
+      callCta: "कॉल करें +91 9588618904",
       prototypeLink: "किडा ग्राहक पोर्टल खोलें",
     },
     ecosystem: {
@@ -325,7 +325,7 @@ export const COPY = {
         {
           index: "02",
           title: "व्हाट्सएप और कॉल-आधारित बुकिंग",
-          body: "वरिष्ठ नागरिकों और स्मार्टफोन से असहज यात्रियों के लिए +91 7030700322 पर व्हाट्सएप या कॉल द्वारा आसान बुकिंग।",
+          body: "वरिष्ठ नागरिकों और स्मार्टफोन से असहज यात्रियों के लिए +91 7030700322 पर व्हाट्सएप चैटबॉट या +91 9588618904 पर कॉल द्वारा आसान बुकिंग।",
         },
         {
           index: "03",
@@ -358,7 +358,7 @@ export const COPY = {
         {
           num: "01",
           title: "अपना माध्यम चुनें",
-          body: "किडा ऐप खोलें, +91 7030700322 पर व्हाट्सएप संदेश भेजें या सीधे हमारे सहायता डेस्क पर कॉल करें।",
+          body: "किडा ऐप खोलें, +91 7030700322 पर व्हाट्सएप संदेश भेजें या +91 9588618904 पर हमारे सहायता डेस्क को कॉल करें।",
         },
         {
           num: "02",
@@ -390,7 +390,7 @@ export const COPY = {
       captainPoints: [
         "ऑटो, मिनी, सेडान और 7-सीटर चालकों के लिए खुला अवसर",
         "संदर्भ आईडी के साथ ऑनलाइन आवेदन स्थिति ट्रैकिंग",
-        "+91 7030700322 पर समर्पित कैप्टन सहायता डेस्क",
+        "+91 9588618904 पर समर्पित कैप्टन सहायता डेस्क",
         "स्थानीय नियमों और सुरक्षा मानकों पर आधारित स्पष्ट ऑनबोर्डिंग",
       ],
     },

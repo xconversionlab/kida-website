@@ -6,7 +6,7 @@ import { InquiryForm } from "@/components/InquiryForm";
 
 export const metadata: Metadata = {
   title: "Customer Support",
-  description: "KIDA CABS Customer Support — ride questions, WhatsApp assistance, and call-desk help on +91 7030700322.",
+  description: "KIDA CABS Customer Support — ride questions, WhatsApp assistance, and call-desk help on +91 9588618904.",
 };
 
 export default function CustomerSupportPage() {
@@ -25,7 +25,7 @@ export default function CustomerSupportPage() {
           <div className="rounded-2xl border border-line bg-surface p-6">
             <h2 className="font-display text-2xl text-ink">Direct Helpline</h2>
             <p className="mt-2 text-sm text-muted">
-              Call or message in English, Marathi, or Hindi.
+              Call customer support in English, Marathi, or Hindi, or use the separate WhatsApp chatbot.
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <a
@@ -42,7 +42,7 @@ export default function CustomerSupportPage() {
                 className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-primary px-4 text-sm font-semibold text-primary-ink"
               >
                 <MessageCircle className="size-4" aria-hidden="true" />
-                WhatsApp Support
+                WhatsApp Chatbot
               </a>
             </div>
             <p className="mt-4 text-xs text-muted">Email: {BRAND.supportEmail}</p>

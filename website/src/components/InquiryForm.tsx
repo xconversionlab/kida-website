@@ -98,7 +98,7 @@ export function InquiryForm({
                 Request logged · Reference <span className="tabular">{receipt.ticketId}</span>
               </p>
               <p className="text-muted">
-                Your request has been saved to the Kida system. For urgent queries ahead of the January 26, 2027 rollout, call or message +91 7030700322.
+                Your request has been saved to the Kida system. For urgent queries ahead of the January 26, 2027 rollout, call customer support at +91 9588618904 or use the WhatsApp chatbot at +91 7030700322.
               </p>
               <button
                 type="button"

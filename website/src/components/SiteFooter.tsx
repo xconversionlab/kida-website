@@ -21,10 +21,14 @@ export function SiteFooter() {
             </p>
             <div className="space-y-1 text-sm text-ink">
               <p>
-                <span className="text-muted">Phone &amp; WhatsApp: </span>
+                <span className="text-muted">Support &amp; Operations: </span>
                 <a href={BRAND.contactTel} className="font-semibold tabular hover:text-primary">
                   {BRAND.contactDisplay}
                 </a>
+              </p>
+              <p>
+                <span className="text-muted">WhatsApp Chatbot: </span>
+                <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" className="font-semibold tabular hover:text-primary">{BRAND.whatsappDisplay}</a>
               </p>
               <p>
                 <span className="text-muted">Official domain: </span>
@@ -82,7 +86,7 @@ export function SiteFooter() {
                   rel="noopener noreferrer"
                   className="hover:text-ink"
                 >
-                  WhatsApp Assistant
+                  WhatsApp Chatbot
                 </a>
               </li>
             </ul>

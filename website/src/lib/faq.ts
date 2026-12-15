@@ -17,7 +17,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "riders",
     question: "Can I book a Kida ride without using a smartphone app?",
     answer:
-      "Yes. Alongside the Kida Customer App, riders can request booking assistance on WhatsApp or by calling +91 7030700322. Phone and WhatsApp bookings use landmark-based pickups and explicit customer consent before any location link is opened.",
+      "Yes. Alongside the Kida Customer App, riders can request booking assistance through the WhatsApp chatbot at +91 7030700322 or by calling +91 9588618904. Phone and WhatsApp bookings use landmark-based pickups and explicit customer consent before any location link is opened.",
   },
   {
     category: "riders",
@@ -29,7 +29,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "captains",
     question: "How do drivers and vehicle owners apply to become a Kida Captain?",
     answer:
-      "Prospective Captains can sign in directly on the Become a Captain page, upload documents and submit their application. Check progress on the Application Status page or contact +91 7030700322.",
+      "Prospective Captains can sign in directly on the Become a Captain page, upload documents and submit their application. Check progress on the Application Status page or call +91 9588618904.",
   },
   {
     category: "captains",
