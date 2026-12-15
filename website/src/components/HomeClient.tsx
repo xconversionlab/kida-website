@@ -9,7 +9,7 @@ import { AppDownloadSection } from "./AppDownloadSection";
 import { FaqAccordion } from "./FaqAccordion";
 import { LocaleBar, useLocale } from "./LocaleProvider";
 import { MediaFrame } from "./MediaFrame";
-import { FleetExplorer, JourneyArtwork } from "./PremiumExperience";
+import { FleetExplorer } from "./PremiumExperience";
 
 export function HomeClient() {
   const { locale, copy } = useLocale();
@@ -88,7 +88,6 @@ export function HomeClient() {
               className="aspect-[16/10] lg:aspect-auto lg:h-full"
               priority
             />
-            <JourneyArtwork />
           </div>
         </div>
 
