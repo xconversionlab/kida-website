@@ -5,10 +5,11 @@ import { createHmac } from "node:crypto";
 import { NextResponse } from "next/server";
 let pool: Pool | undefined;
 export function db(){if(!process.env.DATABASE_URL)throw new Error("Database not configured");return pool??=new Pool({connectionString:process.env.DATABASE_URL,max:4,connectionTimeoutMillis:8000,idleTimeoutMillis:15000});}
-let auth: ReturnType<typeof betterAuth>|undefined;
-export function getAuth(){const secret=process.env.BETTER_AUTH_SECRET;if(!secret)throw new Error("Authentication not configured");
+let auth: ReturnType<typeof createAuth>|undefined;
+export function getAuth(){return auth??=createAuth();}
+function createAuth(){const secret=process.env.BETTER_AUTH_SECRET;if(!secret)throw new Error("Authentication not configured");
 const hosts=["kidacabs.com","www.kidacabs.com","kida-website-one.vercel.app",process.env.VERCEL_URL,process.env.VERCEL_PROJECT_PRODUCTION_URL,process.env.VERCEL_BRANCH_URL].filter((x):x is string=>!!x);
-return auth??=betterAuth({database:db(),secret,baseURL:{allowedHosts:hosts,protocol:"https",fallback:"https://kidacabs.com"},trustedOrigins:hosts.map(h=>"https://"+h),emailAndPassword:{enabled:true,requireEmailVerification:false,revokeSessionsOnPasswordReset:true},session:{cookieCache:{enabled:false}},advanced:{useSecureCookies:true,cookiePrefix:"kida-web"},rateLimit:{enabled:true,window:60,max:15}});}
+return betterAuth({database:db(),secret,baseURL:{allowedHosts:hosts,protocol:"https",fallback:"https://kidacabs.com"},trustedOrigins:hosts.map(h=>"https://"+h),emailAndPassword:{enabled:true,requireEmailVerification:false,revokeSessionsOnPasswordReset:true},session:{cookieCache:{enabled:false}},advanced:{useSecureCookies:true,cookiePrefix:"kida-web"},rateLimit:{enabled:true,window:60,max:15}});}
 export class HttpError extends Error{constructor(public status:number,message:string){super(message);}}
 export function responseError(e:unknown){if(e instanceof HttpError)return NextResponse.json({ok:false,error:e.message},{status:e.status,headers:{"Cache-Control":"no-store"}});console.error("Kida website request failed");return NextResponse.json({ok:false,error:"Service temporarily unavailable. Please retry."},{status:503,headers:{"Cache-Control":"no-store"}});}
 export function sameOrigin(req:Request){const origin=req.headers.get("origin");if(origin&&origin!==new URL(req.url).origin)throw new HttpError(403,"Request origin not allowed.");const site=req.headers.get("sec-fetch-site");if(site&&site!=="same-origin"&&site!=="none")throw new HttpError(403,"Request origin not allowed.");}
