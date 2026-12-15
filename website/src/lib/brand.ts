@@ -15,7 +15,8 @@ export const BRAND = {
   partnersEmail: "partners@kidacabs.com",
   careersEmail: "careers@kidacabs.com",
   grievanceEmail: "grievance@kidacabs.com",
-  appPrototypeUrl: process.env.NEXT_PUBLIC_APP_URL || "/prototype",
+  appPrototypeUrl: process.env.NEXT_PUBLIC_APP_URL || "https://kida-customer-prototype.vercel.app",
+  captainPortalUrl: process.env.NEXT_PUBLIC_CAPTAIN_URL || "https://kida-customer-prototype.vercel.app/captain",
 } as const;
 
 export function whatsappUrl(message?: string): string {
