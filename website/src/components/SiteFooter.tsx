@@ -9,7 +9,7 @@ export function SiteFooter() {
   const { copy } = useLocale();
 
   return (
-    <footer className="border-t border-line bg-surface text-ink">
+    <footer className="kida-site-footer border-t border-line bg-surface text-ink">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 border-b border-line pb-12 lg:grid-cols-[1.3fr_repeat(4,minmax(0,1fr))]">
           <div className="space-y-4">

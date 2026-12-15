@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { BRAND, whatsappUrl } from "@/lib/brand";
@@ -9,8 +10,11 @@ import { LocaleBar, useLocale } from "./LocaleProvider";
 
 export function SiteHeader() {
   const { copy } = useLocale();
+  const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
 
+  useEffect(()=>{setMenuOpen(false);},[pathname]);
+  useEffect(()=>{if(!menuOpen)return;const close=(e:KeyboardEvent)=>{if(e.key==="Escape")setMenuOpen(false);};window.addEventListener("keydown",close);return()=>window.removeEventListener("keydown",close);},[menuOpen]);
   const navItems = [
     { href: "/ride", label: copy.nav.ride },
     { href: "/captain", label: copy.nav.captain },
@@ -40,8 +44,8 @@ export function SiteHeader() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-8 px-4 py-3 sm:px-6">
+    <header className="kida-site-header sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur-sm">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
         {/* Zone 1: Official Kida Brand Lockup */}
         <Link
           href="/"
@@ -52,11 +56,12 @@ export function SiteHeader() {
         </Link>
 
         {/* Zone 2: Concise single-line text links */}
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary navigation">
+        <nav className="hidden items-center gap-5 xl:flex" aria-label="Primary navigation">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
+              aria-current={pathname===item.href?"page":undefined}
               className="whitespace-nowrap shrink-0 text-sm font-medium text-muted transition-colors hover:text-ink hover:underline hover:decoration-primary hover:underline-offset-6 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             >
               {item.label}
@@ -77,7 +82,7 @@ export function SiteHeader() {
           <button
             type="button"
             onClick={() => setMenuOpen((prev) => !prev)}
-            className="inline-flex size-10 items-center justify-center rounded-xl border border-line bg-paper text-ink md:hidden"
+            className="inline-flex size-10 items-center justify-center rounded-xl border border-line bg-paper text-ink xl:hidden"
             aria-expanded={menuOpen}
             aria-label={menuOpen ? "Close menu" : "Open menu"}
           >

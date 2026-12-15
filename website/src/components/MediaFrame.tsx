@@ -30,12 +30,14 @@ export function MediaFrame({
   }
 
   return (
-    <div className={`overflow-hidden rounded-2xl border border-line bg-paper-deep ${className}`}>
+    <div className={`kida-media overflow-hidden rounded-2xl border border-line bg-paper-deep ${className}`}>
       <img
         src={src}
         alt={alt}
         referrerPolicy="no-referrer"
         loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : "auto"}
+        decoding="async"
         onError={() => setFailed(true)}
         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
       />

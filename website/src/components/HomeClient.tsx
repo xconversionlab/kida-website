@@ -5,23 +5,22 @@ import { ArrowRight, ArrowUpRight, Globe2, MessageCircle, Phone, ShieldCheck } f
 import { BRAND, whatsappUrl } from "@/lib/brand";
 import { FAQ_ITEMS } from "@/lib/faq";
 import { MAHARASHTRA_LOCATIONS } from "@/lib/locations";
-import { VEHICLE_CATEGORIES } from "@/lib/vehicles";
 import { AppDownloadSection } from "./AppDownloadSection";
-import { VehicleIllustration } from "./BrandMark";
 import { FaqAccordion } from "./FaqAccordion";
 import { LocaleBar, useLocale } from "./LocaleProvider";
 import { MediaFrame } from "./MediaFrame";
+import { FleetExplorer, JourneyArtwork } from "./PremiumExperience";
 
 export function HomeClient() {
   const { locale, copy } = useLocale();
   const launchHubs = MAHARASHTRA_LOCATIONS.filter((loc) => loc.phaseStatus === "phase1");
 
   return (
-    <div className="kida-rise">
+    <div className="kida-home">
       {/* 1. Editorial Hero Section */}
-      <section className="mx-auto max-w-6xl px-4 pb-16 pt-10 sm:px-6 sm:pt-14 lg:pb-24">
+      <section className="kida-hero mx-auto max-w-6xl px-4 pb-16 pt-10 sm:px-6 sm:pt-14 lg:pb-24">
         <div className="grid items-stretch gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12">
-          <div className="flex flex-col justify-between">
+          <div className="kida-hero-copy flex flex-col justify-between">
             <div>
               <p className="text-xs font-semibold tracking-wide text-primary">
                 {copy.hero.kicker}
@@ -82,18 +81,19 @@ export function HomeClient() {
             </div>
           </div>
 
-          <div className="group flex flex-col">
+          <div className="kida-hero-media group relative flex flex-col">
             <MediaFrame
               src="/images/hero-maharashtra.jpg"
               alt="Modern white hatchback cab and black-and-yellow auto-rickshaw on a sunlit Pune Maharashtra boulevard"
               className="aspect-[16/10] lg:aspect-auto lg:h-full"
               priority
             />
+            <JourneyArtwork />
           </div>
         </div>
 
         {/* Connected Ecosystem Strip */}
-        <div className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+        <div className="kida-ecosystem mt-14 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
           {copy.ecosystem.items.map((item) => (
             <div key={item.index} className="bg-surface p-6">
               <p className="text-xs font-semibold tabular text-primary">{item.index}</p>
@@ -111,7 +111,7 @@ export function HomeClient() {
             <div className="max-w-2xl">
               <p className="text-xs font-semibold text-primary">Supported Fleet Categories</p>
               <h2 className="mt-2 font-display text-3xl text-ink sm:text-4xl">
-                Five road-ready choices for every Maharashtra trip
+                {locale === "mr" ? "महाराष्ट्रातील प्रत्येक प्रवासासाठी चार पर्याय" : locale === "hi" ? "महाराष्ट्र के हर सफर के लिए चार विकल्प" : "Four road-ready choices for every Maharashtra trip"}
               </h2>
             </div>
             <Link
@@ -123,45 +123,7 @@ export function HomeClient() {
             </Link>
           </div>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {VEHICLE_CATEGORIES.map((vehicle, index) => (
-              <Link
-                key={vehicle.id}
-                href={vehicle.href}
-                className={`group flex flex-col justify-between rounded-2xl border border-line bg-paper/45 p-6 transition-colors hover:border-primary/50 hover:bg-surface ${
-                  index === 4 ? "md:col-span-2 lg:col-span-1" : ""
-                }`}
-              >
-                <div>
-                  <MediaFrame
-                    src={vehicle.image}
-                    alt={vehicle.imageAlt}
-                    className="aspect-[16/10]"
-                  />
-                  <div className="mt-5 flex items-center justify-between gap-4">
-                    <VehicleIllustration
-                      id={vehicle.id}
-                      className="kida-vehicle-motion h-10 w-18 text-ink"
-                    />
-                    <span className="text-xs font-medium tabular text-muted">
-                      Up to {vehicle.seats} {vehicle.seats === 1 ? "passenger" : "passengers"}
-                    </span>
-                  </div>
-                  <h3 className="mt-3 font-display text-2xl text-ink">
-                    {vehicle.name[locale]}
-                  </h3>
-                  <p className="mt-1 text-xs text-muted">{vehicle.kicker[locale]}</p>
-                  <p className="mt-3 text-sm leading-relaxed text-muted">
-                    {vehicle.summary[locale]}
-                  </p>
-                </div>
-                <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
-                  Explore {vehicle.name.en}
-                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                </span>
-              </Link>
-            ))}
-          </div>
+          <FleetExplorer />
         </div>
       </section>
 
