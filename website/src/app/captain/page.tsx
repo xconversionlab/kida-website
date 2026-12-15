@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { BRAND, whatsappUrl } from "@/lib/brand";
 import { MAHARASHTRA_LOCATIONS } from "@/lib/locations";
 import { AccountGate } from "@/components/AccountGate";
+import { DriverShareCommitment } from "@/components/KidaCommitments";
 import { CaptainDocuments } from "@/components/CaptainDocuments";
 type CaptainApplicationRecord = {referenceId:string;status:string};
 import { VEHICLE_CATEGORIES, type VehicleCategoryId } from "@/lib/vehicles";
@@ -276,6 +277,7 @@ export default function CaptainPage() {
         </div>
 
         <aside className="space-y-6">
+          <DriverShareCommitment />
           <div className="rounded-2xl border border-line bg-surface p-6">
             <h3 className="font-display text-2xl text-ink">Already Applied?</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted">

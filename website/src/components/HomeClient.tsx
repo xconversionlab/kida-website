@@ -104,6 +104,8 @@ export function HomeClient() {
         </div>
       </section>
 
+      <KidaCommitments />
+
       {/* 2. Vehicle Category Showcase */}
       <section className="border-t border-line bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -220,7 +222,6 @@ export function HomeClient() {
       </section>
 
       {/* 5. Customer & Captain App Download Experience */}
-      <KidaCommitments />
       <AppDownloadSection />
 
       {/* 6. Safety & Security Section */}

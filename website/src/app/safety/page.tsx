@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Lock, Phone, ShieldCheck, UserCheck } from "lucide-react";
 import { BRAND } from "@/lib/brand";
 import { MediaFrame } from "@/components/MediaFrame";
+import { WomenRideCommitment } from "@/components/KidaCommitments";
 
 export const metadata: Metadata = {
   title: "Safety",
@@ -44,6 +45,8 @@ export default function SafetyPage() {
           priority
         />
       </div>
+
+      <WomenRideCommitment />
 
       <div className="mt-14 grid gap-6 md:grid-cols-3">
         <div className="rounded-2xl border border-line bg-surface p-6">
